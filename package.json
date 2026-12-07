@@ -1,7 +1,7 @@
 {
-  "name": "bcr-tx-api",
+  "name": "bcr-api",
   "version": "1.0.0",
-  "description": "API Baccarat: ban moi nhat, 20 ban gan nhat, health",
+  "description": "API Baccarat - giu nguyen format goc, chi 1 route /api/bcr",
   "main": "bcr.js",
   "scripts": {
     "start": "node bcr.js"
