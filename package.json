@@ -1,12 +1,26 @@
 {
-  "name": "bcr-api",
+  "name": "baccarat-bcr-api",
   "version": "1.0.0",
-  "description": "API Baccarat - giu nguyen format goc, chi 1 route /api/bcr",
-  "main": "bcr.js",
+  "description": "API lấy lịch sử kết quả Baccarat (BCR) - Flask backend, port 3999",
+  "private": true,
+  "main": "bcr.py",
   "scripts": {
-    "start": "node bcr.js"
+    "start": "python bcr.py",
+    "dev": "python bcr.py",
+    "install:py": "pip install -r requirements.txt"
   },
-  "dependencies": {
-    "express": "^4.19.2"
-  }
+  "keywords": [
+    "baccarat",
+    "bcr",
+    "api",
+    "flask",
+    "history"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {}
 }
